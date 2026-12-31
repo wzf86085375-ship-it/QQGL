@@ -1,0 +1,710 @@
+{
+  "default_config": {
+    "type": "object",
+    "description": "默认配置（点这里收起/展开）",
+    "collapsed": false,
+    "items": {
+      "enabled": {
+        "type": "bool",
+        "description": "是否开启群管",
+        "default": true
+      },
+      "welcome_enabled": {
+        "type": "bool",
+        "description": "是否开启入群欢迎",
+        "default": true
+      },
+      "welcome_text": {
+        "type": "text",
+        "description": "入群欢迎语",
+        "default": "欢迎新成员加入！"
+      },
+      "leave_enabled": {
+        "type": "bool",
+        "description": "是否开启退群通报",
+        "default": true
+      },
+      "leave_text": {
+        "type": "text",
+        "description": "退群通报内容",
+        "default": "有成员离开了群聊。"
+      },
+      "default_mute_minutes": {
+        "type": "int",
+        "description": "手动禁言未写时长时的默认分钟数",
+        "default": 10
+      },
+      "auto_mute": {
+        "type": "bool",
+        "description": "违规达到警告次数后自动禁言",
+        "default": true
+      },
+      "default_warning_count": {
+        "type": "int",
+        "description": "累计警告多少次后自动禁言",
+        "default": 3
+      },
+      "profanity_enabled": {
+        "type": "bool",
+        "description": "是否开启自定义违禁词",
+        "default": true
+      },
+      "banned_words": {
+        "type": "list",
+        "description": "违禁词列表（与各撤回开关共用下面的处罚规则）",
+        "default": []
+      },
+      "recall_enabled": {
+        "type": "bool",
+        "description": "违规时撤回消息",
+        "default": true
+      },
+      "violation_mute_minutes": {
+        "type": "int",
+        "description": "违规自动禁言时长（分钟）",
+        "default": 60
+      },
+      "vote_duration": {
+        "type": "int",
+        "description": "投票持续时间（秒）",
+        "default": 120
+      },
+      "vote_min_votes": {
+        "type": "int",
+        "description": "投票通过所需最少票数",
+        "default": 3
+      },
+      "vote_pass_ratio": {
+        "type": "float",
+        "description": "赞成票比例（0-1）",
+        "default": 0.6
+      },
+      "vote_mute_minutes": {
+        "type": "int",
+        "description": "投票通过后的禁言时长（分钟）",
+        "default": 10
+      },
+      "block_card": {
+        "type": "bool",
+        "description": "撤回所有卡片消息",
+        "default": false
+      },
+      "block_contact_card": {
+        "type": "bool",
+        "description": "撤回名片",
+        "default": false
+      },
+      "block_miniapp": {
+        "type": "bool",
+        "description": "撤回小程序",
+        "default": false
+      },
+      "block_tuwen": {
+        "type": "bool",
+        "description": "撤回图文H5",
+        "default": false
+      },
+      "block_feed": {
+        "type": "bool",
+        "description": "撤回图文卡片（群相册、频道帖子、分享卡片）",
+        "default": false
+      },
+      "block_video_share": {
+        "type": "bool",
+        "description": "撤回视频分享",
+        "default": false
+      },
+      "block_map": {
+        "type": "bool",
+        "description": "撤回位置消息",
+        "default": false
+      },
+      "block_music_together": {
+        "type": "bool",
+        "description": "撤回一起听歌邀请",
+        "default": false
+      },
+      "block_chat_record": {
+        "type": "bool",
+        "description": "撤回聊天记录",
+        "default": false
+      },
+      "block_voice": {
+        "type": "bool",
+        "description": "撤回语音消息",
+        "default": false
+      },
+      "block_link": {
+        "type": "bool",
+        "description": "撤回含链接的消息",
+        "default": false
+      },
+      "block_image": {
+        "type": "bool",
+        "description": "撤回含图片的消息",
+        "default": false
+      },
+      "block_video": {
+        "type": "bool",
+        "description": "撤回含视频的消息",
+        "default": false
+      },
+      "block_file": {
+        "type": "bool",
+        "description": "撤回含文件的消息",
+        "default": false
+      },
+      "block_emoji": {
+        "type": "bool",
+        "description": "撤回含表情的消息",
+        "default": false
+      },
+      "block_digits": {
+        "type": "bool",
+        "description": "撤回含一长串数字的消息",
+        "default": false
+      },
+      "digits_min": {
+        "type": "int",
+        "description": "数字最少位数",
+        "default": 7
+      },
+      "digits_max": {
+        "type": "int",
+        "description": "数字最多位数",
+        "default": 15
+      },
+      "block_long": {
+        "type": "bool",
+        "description": "撤回超长消息",
+        "default": false
+      },
+      "long_limit": {
+        "type": "int",
+        "description": "超过多少个字撤回",
+        "default": 100
+      },
+      "flood_enabled": {
+        "type": "bool",
+        "description": "开启防刷屏",
+        "default": false
+      },
+      "flood_minutes": {
+        "type": "int",
+        "description": "防刷屏统计时间（分钟）",
+        "default": 1
+      },
+      "flood_count": {
+        "type": "int",
+        "description": "同一成员在统计时间内发到几条算刷屏（最少 2）",
+        "default": 10
+      }
+    }
+  },
+  "enabled": {
+    "type": "bool",
+    "description": "是否开启群管",
+    "default": true,
+    "invisible": true
+  },
+  "welcome_enabled": {
+    "type": "bool",
+    "description": "是否开启入群欢迎",
+    "default": true,
+    "invisible": true
+  },
+  "welcome_text": {
+    "type": "text",
+    "description": "入群欢迎语",
+    "default": "欢迎新成员加入！",
+    "invisible": true
+  },
+  "leave_enabled": {
+    "type": "bool",
+    "description": "是否开启退群通报",
+    "default": true,
+    "invisible": true
+  },
+  "leave_text": {
+    "type": "text",
+    "description": "退群通报内容",
+    "default": "有成员离开了群聊。",
+    "invisible": true
+  },
+  "default_mute_minutes": {
+    "type": "int",
+    "description": "手动禁言未写时长时的默认分钟数",
+    "default": 10,
+    "invisible": true
+  },
+  "auto_mute": {
+    "type": "bool",
+    "description": "违规达到警告次数后自动禁言",
+    "default": true,
+    "invisible": true
+  },
+  "default_warning_count": {
+    "type": "int",
+    "description": "累计警告多少次后自动禁言",
+    "default": 3,
+    "invisible": true
+  },
+  "profanity_enabled": {
+    "type": "bool",
+    "description": "是否开启自定义违禁词",
+    "default": true,
+    "invisible": true
+  },
+  "banned_words": {
+    "type": "list",
+    "description": "违禁词列表（与各撤回开关共用下面的处罚规则）",
+    "default": [],
+    "invisible": true
+  },
+  "recall_enabled": {
+    "type": "bool",
+    "description": "违规时撤回消息",
+    "default": true,
+    "invisible": true
+  },
+  "violation_mute_minutes": {
+    "type": "int",
+    "description": "违规自动禁言时长（分钟）",
+    "default": 60,
+    "invisible": true
+  },
+  "word_rules": {
+    "type": "template_list",
+    "description": "自定义违禁词及处罚规则",
+    "default": [],
+    "templates": {
+      "word": {
+        "name": "违禁词规则",
+        "display_item": "word",
+        "items": {
+          "word": {
+            "type": "string",
+            "description": "违禁词",
+            "default": ""
+          },
+          "recall": {
+            "type": "bool",
+            "description": "是否撤回消息",
+            "default": true
+          },
+          "warning_count": {
+            "type": "int",
+            "description": "触发多少次警告后禁言",
+            "default": 3
+          },
+          "mute_minutes": {
+            "type": "int",
+            "description": "禁言时长（分钟）",
+            "default": 60
+          }
+        }
+      }
+    },
+    "invisible": true
+  },
+  "vote_duration": {
+    "type": "int",
+    "description": "投票持续时间（秒）",
+    "default": 120,
+    "invisible": true
+  },
+  "vote_min_votes": {
+    "type": "int",
+    "description": "投票通过所需最少票数",
+    "default": 3,
+    "invisible": true
+  },
+  "vote_pass_ratio": {
+    "type": "float",
+    "description": "赞成票比例（0-1）",
+    "default": 0.6,
+    "invisible": true
+  },
+  "vote_mute_minutes": {
+    "type": "int",
+    "description": "投票通过后的禁言时长（分钟）",
+    "default": 10,
+    "invisible": true
+  },
+  "block_card": {
+    "type": "bool",
+    "description": "撤回所有卡片消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_contact_card": {
+    "type": "bool",
+    "description": "撤回名片",
+    "default": false,
+    "invisible": true
+  },
+  "block_miniapp": {
+    "type": "bool",
+    "description": "撤回小程序",
+    "default": false,
+    "invisible": true
+  },
+  "block_tuwen": {
+    "type": "bool",
+    "description": "撤回图文H5",
+    "default": false,
+    "invisible": true
+  },
+  "block_feed": {
+    "type": "bool",
+    "description": "撤回图文卡片（群相册、频道帖子、分享卡片）",
+    "default": false,
+    "invisible": true
+  },
+  "block_video_share": {
+    "type": "bool",
+    "description": "撤回视频分享",
+    "default": false,
+    "invisible": true
+  },
+  "block_map": {
+    "type": "bool",
+    "description": "撤回位置消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_music_together": {
+    "type": "bool",
+    "description": "撤回一起听歌邀请",
+    "default": false,
+    "invisible": true
+  },
+  "block_chat_record": {
+    "type": "bool",
+    "description": "撤回聊天记录",
+    "default": false,
+    "invisible": true
+  },
+  "block_voice": {
+    "type": "bool",
+    "description": "撤回语音消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_link": {
+    "type": "bool",
+    "description": "撤回含链接的消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_image": {
+    "type": "bool",
+    "description": "撤回含图片的消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_video": {
+    "type": "bool",
+    "description": "撤回含视频的消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_file": {
+    "type": "bool",
+    "description": "撤回含文件的消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_emoji": {
+    "type": "bool",
+    "description": "撤回含表情的消息",
+    "default": false,
+    "invisible": true
+  },
+  "block_digits": {
+    "type": "bool",
+    "description": "撤回含一长串数字的消息",
+    "default": false,
+    "invisible": true
+  },
+  "digits_min": {
+    "type": "int",
+    "description": "数字最少位数",
+    "default": 7,
+    "invisible": true
+  },
+  "digits_max": {
+    "type": "int",
+    "description": "数字最多位数",
+    "default": 15,
+    "invisible": true
+  },
+  "block_long": {
+    "type": "bool",
+    "description": "撤回超长消息",
+    "default": false,
+    "invisible": true
+  },
+  "long_limit": {
+    "type": "int",
+    "description": "超过多少个字撤回",
+    "default": 100,
+    "invisible": true
+  },
+  "flood_enabled": {
+    "type": "bool",
+    "description": "开启防刷屏",
+    "default": false,
+    "invisible": true
+  },
+  "flood_minutes": {
+    "type": "int",
+    "description": "防刷屏统计时间（分钟）",
+    "default": 1,
+    "invisible": true
+  },
+  "flood_count": {
+    "type": "int",
+    "description": "同一成员在统计时间内发到几条算刷屏（最少 2）",
+    "default": 10,
+    "invisible": true
+  },
+  "group_configs": {
+    "type": "template_list",
+    "description": "分群配置（机器人识别到的群自动出现在这里）",
+    "default": [],
+    "templates": {
+      "group": {
+        "name": "群配置",
+        "display_item": "group_name",
+        "items": {
+          "group_name": {
+            "type": "string",
+            "description": "群名（自动识别）",
+            "default": ""
+          },
+          "group_id": {
+            "type": "string",
+            "description": "群 ID（自动识别，勿改）",
+            "default": ""
+          },
+          "custom": {
+            "type": "bool",
+            "description": "本群使用独立配置（关闭则跟随默认配置）",
+            "default": false
+          },
+          "whitelist_view": {
+            "type": "list",
+            "description": "本群白名单（不开独立配置也生效；只读，增删请在群里发指令）",
+            "default": []
+          },
+          "privileged_view": {
+            "type": "list",
+            "description": "本群特权成员（不开独立配置也生效；只读，增删请在群里发指令）",
+            "default": []
+          },
+          "enabled": {
+            "type": "bool",
+            "description": "是否开启群管",
+            "default": true
+          },
+          "welcome_enabled": {
+            "type": "bool",
+            "description": "是否开启入群欢迎",
+            "default": true
+          },
+          "welcome_text": {
+            "type": "text",
+            "description": "入群欢迎语",
+            "default": "欢迎新成员加入！"
+          },
+          "leave_enabled": {
+            "type": "bool",
+            "description": "是否开启退群通报",
+            "default": true
+          },
+          "leave_text": {
+            "type": "text",
+            "description": "退群通报内容",
+            "default": "有成员离开了群聊。"
+          },
+          "default_mute_minutes": {
+            "type": "int",
+            "description": "手动禁言未写时长时的默认分钟数",
+            "default": 10
+          },
+          "auto_mute": {
+            "type": "bool",
+            "description": "违规达到警告次数后自动禁言",
+            "default": true
+          },
+          "default_warning_count": {
+            "type": "int",
+            "description": "累计警告多少次后自动禁言",
+            "default": 3
+          },
+          "profanity_enabled": {
+            "type": "bool",
+            "description": "是否开启自定义违禁词",
+            "default": true
+          },
+          "banned_words": {
+            "type": "list",
+            "description": "违禁词列表（与各撤回开关共用下面的处罚规则）",
+            "default": []
+          },
+          "recall_enabled": {
+            "type": "bool",
+            "description": "违规时撤回消息",
+            "default": true
+          },
+          "violation_mute_minutes": {
+            "type": "int",
+            "description": "违规自动禁言时长（分钟）",
+            "default": 60
+          },
+          "vote_duration": {
+            "type": "int",
+            "description": "投票持续时间（秒）",
+            "default": 120
+          },
+          "vote_min_votes": {
+            "type": "int",
+            "description": "投票通过所需最少票数",
+            "default": 3
+          },
+          "vote_pass_ratio": {
+            "type": "float",
+            "description": "赞成票比例（0-1）",
+            "default": 0.6
+          },
+          "vote_mute_minutes": {
+            "type": "int",
+            "description": "投票通过后的禁言时长（分钟）",
+            "default": 10
+          },
+          "block_card": {
+            "type": "bool",
+            "description": "撤回所有卡片消息",
+            "default": false
+          },
+          "block_contact_card": {
+            "type": "bool",
+            "description": "撤回名片",
+            "default": false
+          },
+          "block_miniapp": {
+            "type": "bool",
+            "description": "撤回小程序",
+            "default": false
+          },
+          "block_tuwen": {
+            "type": "bool",
+            "description": "撤回图文H5",
+            "default": false
+          },
+          "block_feed": {
+            "type": "bool",
+            "description": "撤回图文卡片（群相册、频道帖子、分享卡片）",
+            "default": false
+          },
+          "block_video_share": {
+            "type": "bool",
+            "description": "撤回视频分享",
+            "default": false
+          },
+          "block_map": {
+            "type": "bool",
+            "description": "撤回位置消息",
+            "default": false
+          },
+          "block_music_together": {
+            "type": "bool",
+            "description": "撤回一起听歌邀请",
+            "default": false
+          },
+          "block_chat_record": {
+            "type": "bool",
+            "description": "撤回聊天记录",
+            "default": false
+          },
+          "block_voice": {
+            "type": "bool",
+            "description": "撤回语音消息",
+            "default": false
+          },
+          "block_link": {
+            "type": "bool",
+            "description": "撤回含链接的消息",
+            "default": false
+          },
+          "block_image": {
+            "type": "bool",
+            "description": "撤回含图片的消息",
+            "default": false
+          },
+          "block_video": {
+            "type": "bool",
+            "description": "撤回含视频的消息",
+            "default": false
+          },
+          "block_file": {
+            "type": "bool",
+            "description": "撤回含文件的消息",
+            "default": false
+          },
+          "block_emoji": {
+            "type": "bool",
+            "description": "撤回含表情的消息",
+            "default": false
+          },
+          "block_digits": {
+            "type": "bool",
+            "description": "撤回含一长串数字的消息",
+            "default": false
+          },
+          "digits_min": {
+            "type": "int",
+            "description": "数字最少位数",
+            "default": 7
+          },
+          "digits_max": {
+            "type": "int",
+            "description": "数字最多位数",
+            "default": 15
+          },
+          "block_long": {
+            "type": "bool",
+            "description": "撤回超长消息",
+            "default": false
+          },
+          "long_limit": {
+            "type": "int",
+            "description": "超过多少个字撤回",
+            "default": 100
+          },
+          "flood_enabled": {
+            "type": "bool",
+            "description": "开启防刷屏",
+            "default": false
+          },
+          "flood_minutes": {
+            "type": "int",
+            "description": "防刷屏统计时间（分钟）",
+            "default": 1
+          },
+          "flood_count": {
+            "type": "int",
+            "description": "同一成员在统计时间内发到几条算刷屏（最少 2）",
+            "default": 10
+          }
+        }
+      }
+    }
+  },
+  "defaults_moved": {
+    "type": "bool",
+    "default": false,
+    "invisible": true
+  }
+}

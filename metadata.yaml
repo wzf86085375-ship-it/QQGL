@@ -1,0 +1,5 @@
+name: astrbot_plugin_group_manager
+desc: QQ 官方机器人群管理助手，包含违禁词、警告、白名单、特权、禁言投票等功能。
+version: v1.0.21
+author: OpenAI
+repo: https://github.com/AstrBotDevs/AstrBot
